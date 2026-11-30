@@ -1,0 +1,4 @@
+3 data validation(s), 3 list(s)
+  Orders A2:A20: list: inline: "open,held,done"
+  Orders B2:B20: list: range: $D$1:$D$3
+  Orders C2:C20: list: name: StatusList
